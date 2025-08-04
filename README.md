@@ -2,7 +2,7 @@
 
 An interactive Shiny web application built using R to help users locate licensed blood banks across India. Users can filter by State and District to view real-time locations on an interactive map along with key details.
 
-## 🚀 Live App
+## 🚀 Live Website
 
 👉 https://bloodbanklocatorr.shinyapps.io/IndianBloodBankLocator/
 
